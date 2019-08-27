@@ -1,50 +1,98 @@
 ``` javascript
 {
   entities: {
-    chirps: {
+    course: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        name: "Awesome 101",
+        authorId: 2,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        name: "Awesome "201",
+        authorId: 2,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        name: "Awesome 301",
+        authorId: 2,
       }
     },
     users: {
-      11: {
-        id: 11,
+      1: {
+        id: 1,
         username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        user_role: "student",
       },
-      25: {
-        id: 25,
+      2: {
+        id: 2,
         username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        user_role: "student",
+        authoredCourse: [1],
+        authoredModule: [1],
+        authoredTask: [1],
+        preferred_name: "blue",
       }
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+
+    course: {
+      1: {
+        id: 1,
+        name: "Awesome 101",
+        authorId: 2,
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
+      2: {
+        id: 2,
+        name: "Awesome "201",
+        authorId: 2,
       },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      3: {
+        id: 3,
+        name: "Awesome 301",
+        authorId: 2,
+      }
+    },
+
+    module: {
+      1: {
+        id: 1,
+        name: "Awesome 101",
+        authorId: 2,
       },
-    }
+      2: {
+        id: 2,
+        name: "Awesome "201",
+        authorId: 2,
+      },
+      3: {
+        id: 3,
+        name: "Awesome 301",
+        authorId: 2,
+      }
+    },
+
+    task: {
+      1: {
+        id: 1,
+        name: "Awesome 101",
+        authorId: 2,
+        moduleId: 2,
+      },
+      2: {
+        id: 2,
+        name: "Awesome "201",
+        authorId: 2,
+        moduleId: 2,
+      },
+      3: {
+        id: 3,
+        name: "Awesome 301",
+        name: "Awesome 301",
+        authorId: 2,
+        moduleId: 2,
+      }
+    },
+
   },
   ui: {
     loading: true/false
