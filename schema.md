@@ -6,31 +6,33 @@ column name     | data type | details
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 `preferred_name` | string | not null
+`user_role` | string | not null
 `pronunciation ` | string | 
 ​
 --- 
 
-## `users`
+## `course`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`username  `      | string    | not null, indexed, unique
-`password_digest` | string    | not null
-`session_token`   | string    | not null, indexed, unique
-`preferred_name` | string | not null
-`pronunciation ` | string | 
-​
+`name  `      | string    | not null, indexed, unique​
 --- 
 
-## `users`
+## `module`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`username  `      | string    | not null, indexed, unique
-`password_digest` | string    | not null
-`session_token`   | string    | not null, indexed, unique
-`preferred_name` | string | not null
-`pronunciation ` | string | 
-​
+`name  `      | string    | not null, indexed, unique
 --- 
+
+## `task`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`name  `      | string    | not null, indexed, unique
+`completed`      | boolean | not null, default: false
+`duration`      | integer| not null
+`body`      | text | not null
+--- 
+
 ​
