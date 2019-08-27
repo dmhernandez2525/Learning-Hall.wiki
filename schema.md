@@ -8,7 +8,9 @@ column name     | data type | details
 `preferred_name` | string | not null
 `user_role` | string | not null
 `pronunciation ` | string | 
-​`authored` | integer |
+​`authoredCourse` | integer |
+​`authoredModule` | integer |
+​`authoredTask` | integer |
 --- 
 
 ## `course`
