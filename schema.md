@@ -27,6 +27,7 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `name  `      | string    | not null, indexed, unique
 `authorId`      | integer    | not null
+`courseId`      | integer    | not null
 --- 
 
 
@@ -39,6 +40,7 @@ column name     | data type | details
 `duration`      | integer| not null
 `body`      | text | not null
 `authorId`      | integer    | not null
+`moduleId`      | integer    | not null
 --- 
 
 ​
