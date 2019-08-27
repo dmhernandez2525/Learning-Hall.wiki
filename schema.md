@@ -16,6 +16,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `      | string    | not null, indexed, unique​
+`authorId`      | integer    | not null
 --- 
 
 ## `module`
@@ -23,7 +24,9 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `      | string    | not null, indexed, unique
+`authorId`      | integer    | not null
 --- 
+
 
 ## `task`
 column name     | data type | details
@@ -33,6 +36,7 @@ column name     | data type | details
 `completed`      | boolean | not null, default: false
 `duration`      | integer| not null
 `body`      | text | not null
+`authorId`      | integer    | not null
 --- 
 
 ​
