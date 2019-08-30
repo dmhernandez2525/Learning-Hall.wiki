@@ -43,4 +43,26 @@ column name     | data type | details
 `moduleId`      | integer    | not null
 --- 
 
+
+
+/////ADD TO SAMPLE STATE
+## `uplode`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`name  `      | string    | not null, indexed, unique
+`file`      | ? | not null
+`authorId`      | integer    | not null
+ 
+
+## `download`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`name  `      | string    | not null, indexed, unique
+`file`      | ? | not null
+`authorId`      | integer    | not null
+`taskId`      | integer    | not null
+--- 
+
 ​
