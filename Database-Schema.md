@@ -51,7 +51,8 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `      | string    | not null, indexed, unique
-`file`      | ? | not null
+`completed`      | boolean | not null, default: false
+`file`      | ? | 
 `authorId`      | integer    | not null
  
 
@@ -60,6 +61,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `      | string    | not null, indexed, unique
+`completed`      | boolean | not null, default: false
 `file`      | ? | not null
 `authorId`      | integer    | not null
 `taskId`      | integer    | not null
